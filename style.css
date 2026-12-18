@@ -66,6 +66,7 @@ button { font: inherit; }
   align-items: center;
   justify-content: space-between;
   gap: 28px;
+  position: relative;
 }
 .brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 700; white-space: nowrap; }
 .brand-mark {
@@ -338,6 +339,7 @@ button { font: inherit; }
 }
 @media (max-width: 700px) {
   .container { width: min(100% - 36px, var(--container)); }
+  body.menu-open { overflow: hidden; }
   .navbar { min-height: 72px; gap: 12px; }
   .menu-toggle {
     width: 42px; height: 42px; display: flex; flex-direction: column;
